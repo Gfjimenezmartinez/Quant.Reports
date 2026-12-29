@@ -1,6 +1,7 @@
 # AI stock articles
 
-Research reports on AI stocks, in the same format as the crypto articles in `past.crypto.articles`.
+Research reports on AI stocks, with the same 34 sections, in the same order, as the crypto articles in `past.crypto.articles`
+(from the Dec 28, 2026 crypto report, version 3).
 The first report has not been published yet.
 
 **Covered:** Nvidia, AMD, Broadcom, TSMC, Marvell, Intel, Micron, Sandisk, Samsung, SK Hynix, Kioxia,
@@ -42,7 +43,10 @@ Nasdaq-100 and S&P 500 for comparison.
 28. The odds inside option prices
 29. Bubble and tipping-point alarms, tested on history
 30. Whether past prices alone predict the next move
-31. Which models earned trust, including the ones that failed
+31. Aftershocks: whether bad days breed bad days (Hawkes process)
+32. How rough volatility is, and whether that helps a forecast
+33. Which names pass volatility to the others (Diebold-Yilmaz)
+34. Which models earned trust, including the ones that failed
 
 Sections 10 to 13, 15, 27 and 28 cover things that matter more for stocks than for crypto.
 

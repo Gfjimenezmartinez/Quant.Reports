@@ -1,0 +1,34 @@
+# AI stock articles
+
+Research reports on AI stocks, in the same format as the crypto articles in `past.crypto.articles`.
+The first report has not been published yet.
+
+**Covered:** Nvidia, AMD, Broadcom, TSMC, Marvell, Intel, Micron, Sandisk, Samsung, SK Hynix, Kioxia,
+Oracle, Microsoft, Alphabet, Meta, Palantir, CoreWeave, Nebius and Anthropic, with the chip index,
+Nasdaq-100 and S&P 500 for comparison.
+
+**Each report includes**
+
+1. News since the last issue
+2. Report card on earlier forecasts
+3. Prices, momentum and distance from the high
+4. How the stocks move together
+5. Volatility now and forecast
+6. What followed past midterm elections
+7. Monte Carlo price ranges, recent and stressed
+8. Odds of reaching key levels
+9. What followed past sharp falls
+10. Earnings dates, surprises and reactions
+11. Valuation, growth and short interest
+12. The move priced into stock options
+13. Overnight versus trading-day returns
+14. Bad days and shared crashes
+15. Sensitivity to interest rates
+16. Ways to spread the risk
+17. Whether any two stocks stay tied together
+18. Prices if the Nasdaq-100 rises or falls
+19. What to watch, name by name
+
+Sections 10 to 13 and 15 cover things that matter more for stocks than for crypto.
+
+Research only. Not investment advice.

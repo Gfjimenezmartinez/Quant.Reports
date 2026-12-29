@@ -29,6 +29,21 @@ Nasdaq-100 and S&P 500 for comparison.
 18. Prices if the Nasdaq-100 rises or falls
 19. What to watch, name by name
 
-Sections 10 to 13 and 15 cover things that matter more for stocks than for crypto.
+**The technical part**
+
+20. The shape of daily returns: five curves compared, fat tails
+21. Volatility forecasts (GARCH, HAR, EWMA) scored on later days, and whether loss limits held
+22. How sure the volatility forecast is (Bayesian GARCH)
+23. Calm, normal or wild: hidden Markov states
+24. Crash dependence (Student-t copula)
+25. How many real forces move the group (random matrix theory)
+26. Beta that moves (Kalman filter)
+27. How New York's session carries into Seoul and Tokyo
+28. The odds inside option prices
+29. Bubble and tipping-point alarms, tested on history
+30. Whether past prices alone predict the next move
+31. Which models earned trust, including the ones that failed
+
+Sections 10 to 13, 15, 27 and 28 cover things that matter more for stocks than for crypto.
 
 Research only. Not investment advice.

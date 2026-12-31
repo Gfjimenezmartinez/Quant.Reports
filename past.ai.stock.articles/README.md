@@ -2,7 +2,7 @@
 
 Research reports on AI stocks, with the same 34 sections, in the same order, as the crypto articles in `past.crypto.articles`
 (from the Dec 28, 2026 crypto report, version 3).
-The first report has not been published yet.
+The first report is dated Dec 28, 2026. File names carry the date of the prices used.
 
 **Covered:** Nvidia, AMD, Broadcom, TSMC, Marvell, Intel, Micron, Sandisk, Samsung, SK Hynix, Kioxia,
 Oracle, Microsoft, Alphabet, Meta, Palantir, CoreWeave, Nebius and Anthropic, with the chip index,
